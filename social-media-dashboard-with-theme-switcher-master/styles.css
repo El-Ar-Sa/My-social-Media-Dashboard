@@ -1,0 +1,252 @@
+body{
+    margin: auto 15px;
+    padding: 15px;
+    
+}
+
+
+#dk-mode{
+text-align: right;
+}
+#chk-box{
+    border-radius: 10px;
+    padding: 15px;
+}
+
+
+
+
+.facebook-card{
+    background-color:rgb(228, 226, 226);
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.no-today{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    color: rgb(8, 189, 8);
+   
+}
+
+.followers{
+    font-size: 20px;
+    color: gray;
+    text-align: center;
+    padding-top: 0px;
+    padding-bottom: 0px;
+
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+.facebook-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+.toggle{display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: rgb(73, 69, 69);
+}
+
+
+/* Twitter Card CSS */
+
+.twitter-card{
+    background-color:rgb(228, 226, 226);
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.twitter-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+/* Instagram Card CSS */
+.instagram-card{
+    background-color:rgb(228, 226, 226);
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.instagram-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+}
+
+/* Youtube Card CSS */
+.youtube-card{
+    background-color:rgb(228, 226, 226);
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+     border-color: red;
+}
+
+.youtube-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+   
+}
+
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+#cards-container{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start; /* prevents vertical stretching */
+    gap: 20px; /* space between cards */
+    flex-wrap: wrap; /* allows wrapping on smaller screens */
+    margin-top: 20px;
+    margin-bottom: 30px;
+    justify-content: center;
+    
+}
+
+.icon-percent{
+    display: flex;
+   align-items: center;
+   
+}
+.fb-down{
+    display: flex;
+    align-items: center;
+    gap: 78px;
+}
+
+h4{
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+.page-views{
+gap: 40px;
+display: flex;
+}
+
+
+
+.fb-page-view{
+    background-color:rgb(228, 226, 226);
+    width: 180px;
+    height: 100px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 0px;
+    padding-bottom: 10px;
+    margin: 2px;
+}
+
+
+.overview-today{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+
+.overview-today2{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+.percent3{
+    color:rgb(8, 189, 8) ;
+}
+
+.percent2{
+    color:red ;
+}
+#percent2p{
+    color:rgb(8, 189, 8) ;
+}
+
+.percent1375{
+    color:rgb(8, 189, 8) ;
+}
+
+.percent303{
+    color:rgb(8, 189, 8) ;
+}
+
+.percent553{
+    color:rgb(8, 189, 8) ;
+}
+
+.percent19{
+    color:red ;
+}
+
+.percent12{
+    color:red ;
+}
+
+.percent1375{
+    color:rgb(8, 189, 8) ;
+}
+
+.fb-page-view2{
+     background-color:rgb(228, 226, 226);
+    width: 180px;
+    height: 100px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 0px;
+    padding-bottom: 10px;
+    margin: 23px;
+    gap: 20px;
+}
+
+h3{
+    color:rgb(97, 96, 96);
+    font-weight: bold;
+    margin-left: 210px;
+}
